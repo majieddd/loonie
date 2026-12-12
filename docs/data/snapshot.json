@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-12T10:34:06+00:00",
+ "generated_at": "2026-12-12T11:12:05+00:00",
  "workers": {
   "workers": [
    {
     "id": "trade",
     "kind": "trade",
     "label": "paper execution",
-    "started_at": "2026-12-12T10:33:52+00:00",
+    "started_at": "2026-12-12T11:11:55+00:00",
     "status": "running",
     "detail": "loading market data",
     "progress": null,
@@ -14,17 +14,17 @@
     "cycle": 0,
     "errors": 0,
     "last_error": "",
-    "heartbeat": "2026-12-12T10:33:52+00:00",
-    "heartbeat_epoch": 1797071632.384408,
+    "heartbeat": "2026-12-12T11:11:55+00:00",
+    "heartbeat_epoch": 1797073915.2191222,
     "uptime_s": 0.0,
-    "heartbeat_age_s": 14.4,
+    "heartbeat_age_s": 10.0,
     "liveness": "live"
    }
   ],
   "live": 1,
   "stale": 0,
   "dead": 0,
-  "updated": "2026-12-12T10:34:06+00:00"
+  "updated": "2026-12-12T11:12:05+00:00"
  },
  "experience": {
   "rows": 0
